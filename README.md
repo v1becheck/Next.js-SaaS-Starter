@@ -2,6 +2,8 @@
 
 A production-ready SaaS application template demonstrating enterprise-grade architecture, security practices, and scalability considerations. Built with Next.js 14 App Router, TypeScript, PostgreSQL, and Stripe integration.
 
+Check [`DIAGRAMS.md`](./DIAGRAMS.md) and [`ARCHITECTURE.md`](./ARCHITECTURE.md) for design details and future improvements.
+
 ## Executive Summary
 
 This codebase demonstrates **production-ready engineering practices** suitable for a senior/staff-level role. Key strengths:
